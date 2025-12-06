@@ -1,0 +1,44 @@
+# Core Dependencies
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# LLM and Agent Framework
+langchain==0.1.20
+langchain-openai==0.0.8
+langchain-anthropic==0.1.11
+langchain-community==0.0.38
+langgraph==0.0.26
+
+# Vector Database
+chromadb==0.4.22
+sentence-transformers==2.2.2
+
+# Document Processing
+pypdf==3.17.4
+python-docx==1.1.0
+beautifulsoup4==4.12.2
+markdownify==0.11.6
+
+# Data & Analysis
+pandas==2.1.4
+numpy==1.26.2
+
+# Financial Data APIs
+yfinance==0.2.33
+requests==2.31.0
+
+# Utilities
+tqdm==4.66.1
+colorama==0.4.6
+
+# Web Interface (optional)
+streamlit==1.29.0
+gradio==4.11.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Jupyter (for development)
+jupyter==1.0.0
+ipykernel==6.27.1
